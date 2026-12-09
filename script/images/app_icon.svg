@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="CoreView">
+<rect x="4" y="4" width="120" height="120" rx="24" fill="#111a1c"/>
+<g fill="none" stroke="#8bd8b3" stroke-linejoin="round" stroke-linecap="round">
+<rect x="32" y="32" width="64" height="64" rx="5" stroke-width="3"/>
+<polyline points="43,72 53,72 60,52 70,80 78,64 87,64" stroke-width="4"/>
+<polyline points="21,48 32,48" stroke-width="3"/>
+<polyline points="21,80 32,80" stroke-width="3"/>
+<polyline points="96,48 107,48" stroke-width="3"/>
+<polyline points="96,80 107,80" stroke-width="3"/>
+<polyline points="48,21 48,32" stroke-width="3"/>
+<polyline points="80,21 80,32" stroke-width="3"/>
+<polyline points="48,96 48,107" stroke-width="3"/>
+<polyline points="80,96 80,107" stroke-width="3"/>
+</g></svg>
